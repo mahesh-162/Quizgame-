@@ -20,7 +20,7 @@ The Python Quiz Game is an engaging and interactive quiz application that challe
 1. **Clone the Repository:** Clone this repository to your local machine using Git.
 
    ```
-   git clone https://github.com/shriyaa01/Python_Quiz_Game.git
+   git clone https://github.com/mahesh-162/Quizgame-
    ```
 2, **Run the Quiz Game:** Execute the Python script to start the quiz.
 
